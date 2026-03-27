@@ -8,6 +8,12 @@ This project was developed as part of the Flodo AI take-home assignment.
 
 ---
 
+## Demo Video
+
+https://drive.google.com/file/d/1MRtdBpHvo5bOes4G8qwX8QY7710nyqSH/view?usp=sharing
+
+---
+
 ## Developer Information
 
 Name: Anurag Shrivas  
@@ -102,7 +108,6 @@ FlodoAssignment/
 │   ├── models.py
 │   ├── schemas.py
 │   ├── database.py
-│   └── routes/
 │
 ├── frontend/
 │   └── task_app/
@@ -112,7 +117,8 @@ FlodoAssignment/
 │       │   ├── services/
 │       │   └── models/
 │
-└── README.md
+├── Screenshots of Project/
+├── README.md
 
 ---
 
@@ -253,6 +259,8 @@ The following screenshots demonstrate the application UI and features:
 
 Screenshots are available in the "Screenshots of Project" folder.
 
+---
+
 ## Conclusion
 
 This project demonstrates:
@@ -263,6 +271,3 @@ This project demonstrates:
 - Problem-solving ability  
 
 The application is complete, functional, and ready for production-level improvements.
-=======
-# flodo-task-manager
->>>>>>> c3414980c14783c8d4d6ee2166a21a7527e762f1
